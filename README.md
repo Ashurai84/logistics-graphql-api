@@ -34,7 +34,8 @@ uvicorn main:app --reload
 
 ### 3. Open the GraphQL Playground
 Open your browser and navigate to the built-in IDE to test queries and mutations:
-**http://127.0.0.1:8000/graphql**
+**Local:** http://127.0.0.1:8000/graphql
+**Live (Production):** [https://logistics-graphql-api.onrender.com/graphql](https://logistics-graphql-api.onrender.com/graphql)
 
 ---
 
